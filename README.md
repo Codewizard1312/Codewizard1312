@@ -14,13 +14,9 @@
 
   <br/>
 
-  <!-- Minimal Monochrome Profile Badges -->
+  <!-- Minimal Monochrome Profile Badge -->
   <p>
-    <img src="https://komarev.com/ghpvc/?username=Codewizard1312&style=for-the-badge&color=171717&labelColor=0A0A0A&label=PROFILE+VIEWS" alt="Profile Views" />
     <img src="https://img.shields.io/github/followers/Codewizard1312?label=FOLLOWERS&style=for-the-badge&color=171717&labelColor=0A0A0A&logo=github&logoColor=FFFFFF" alt="GitHub Followers" />
-    <a href="https://github.com/Codewizard1312?tab=repositories">
-      <img src="https://img.shields.io/badge/PROJECTS-8%20DEPLOYED-FFFFFF?style=for-the-badge&labelColor=0A0A0A&logo=vercel&logoColor=FFFFFF" alt="Deployed Projects" />
-    </a>
   </p>
 </div>
 
@@ -28,21 +24,9 @@
 
 ## `01` About Me
 
-```yaml
-name: Ayush Bhushan
-github: "@Codewizard1312"
-focus:
-  - AI & Machine Learning
-  - Data Analytics & BI Dashboards
-  - Natural Language Processing (NLP)
-  - Computer Vision
-core_stack: [Python, SQL, Power BI, Tableau, Excel, TypeScript]
-status: "Building, analyzing, and shipping end-to-end AI apps"
-```
-
-- Focused on **AI / ML**, **NLP**, **Computer Vision**, and **Data Analytics** — from exploratory analysis and dashboards to deployed web applications.
-- Turning raw datasets into clear, decision-ready insights using **Power BI**, **Tableau**, **Excel**, and **Python**.
-- Shipping full-stack projects with **Python**, **FastAPI**, **TypeScript**, **Next.js**, **Supabase**, and **Vercel** — see the 8 live apps below.
+<div align="center">
+  <img src="./assets/about-card.svg" width="100%" alt="Ayush Bhushan — Flippable About Me Card" />
+</div>
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
@@ -51,39 +35,121 @@ status: "Building, analyzing, and shipping end-to-end AI apps"
 <div align="center">
 
 **Data Analytics & BI**
-<br/>
-<img src="https://img.shields.io/badge/Power%20BI-141414?style=for-the-badge&labelColor=0A0A0A" alt="Power BI" />
-<img src="https://img.shields.io/badge/Tableau-141414?style=for-the-badge&labelColor=0A0A0A" alt="Tableau" />
-<img src="https://img.shields.io/badge/Microsoft%20Excel-141414?style=for-the-badge&labelColor=0A0A0A" alt="Excel" />
-<img src="https://img.shields.io/badge/SQL-141414?style=for-the-badge&logo=postgresql&logoColor=FFFFFF&labelColor=0A0A0A" alt="SQL" />
-<img src="https://img.shields.io/badge/Pandas-141414?style=for-the-badge&logo=pandas&logoColor=FFFFFF&labelColor=0A0A0A" alt="Pandas" />
-<img src="https://img.shields.io/badge/NumPy-141414?style=for-the-badge&logo=numpy&logoColor=FFFFFF&labelColor=0A0A0A" alt="NumPy" />
-
 <br/><br/>
+<table>
+  <tr>
+    <td align="center" width="96">
+      <img src="https://raw.githubusercontent.com/microsoft/PowerBI-Icons/main/SVG/Power-BI.svg" width="40" height="40" alt="Power BI" /><br/>
+      <sub>Power BI</sub>
+    </td>
+    <td align="center" width="96">
+      <img src="./assets/tableau.svg" width="40" height="40" alt="Tableau" /><br/>
+      <sub>Tableau</sub>
+    </td>
+    <td align="center" width="96">
+      <img src="https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/icons/file_type_excel.svg" width="40" height="40" alt="Excel" /><br/>
+      <sub>Excel</sub>
+    </td>
+    <td align="center" width="96">
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" width="40" height="40" alt="SQL / PostgreSQL" /><br/>
+      <sub>SQL</sub>
+    </td>
+    <td align="center" width="96">
+      <img src="./assets/pandas.svg" width="40" height="40" alt="Pandas" /><br/>
+      <sub>Pandas</sub>
+    </td>
+    <td align="center" width="96">
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/numpy/numpy-original.svg" width="40" height="40" alt="NumPy" /><br/>
+      <sub>NumPy</sub>
+    </td>
+    <td align="center" width="96">
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/matplotlib/matplotlib-original.svg" width="40" height="40" alt="Matplotlib" /><br/>
+      <sub>Matplotlib</sub>
+    </td>
+    <td align="center" width="96">
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/plotly/plotly-original.svg" width="40" height="40" alt="Plotly" /><br/>
+      <sub>Plotly</sub>
+    </td>
+  </tr>
+</table>
 
-**AI, Machine Learning, NLP & Vision**
 <br/>
-<img src="https://img.shields.io/badge/Python-141414?style=for-the-badge&logo=python&logoColor=FFFFFF&labelColor=0A0A0A" alt="Python" />
-<img src="https://img.shields.io/badge/Machine%20Learning-141414?style=for-the-badge&labelColor=0A0A0A" alt="Machine Learning" />
-<img src="https://img.shields.io/badge/NLP-141414?style=for-the-badge&labelColor=0A0A0A" alt="NLP" />
-<img src="https://img.shields.io/badge/Computer%20Vision-141414?style=for-the-badge&labelColor=0A0A0A" alt="Computer Vision" />
-<img src="https://img.shields.io/badge/Scikit--Learn-141414?style=for-the-badge&logo=scikitlearn&logoColor=FFFFFF&labelColor=0A0A0A" alt="Scikit-Learn" />
-<img src="https://img.shields.io/badge/PyTorch-141414?style=for-the-badge&logo=pytorch&logoColor=FFFFFF&labelColor=0A0A0A" alt="PyTorch" />
-<img src="https://img.shields.io/badge/TensorFlow-141414?style=for-the-badge&logo=tensorflow&logoColor=FFFFFF&labelColor=0A0A0A" alt="TensorFlow" />
-<img src="https://img.shields.io/badge/OpenCV-141414?style=for-the-badge&logo=opencv&logoColor=FFFFFF&labelColor=0A0A0A" alt="OpenCV" />
-<img src="https://img.shields.io/badge/Jupyter-141414?style=for-the-badge&logo=jupyter&logoColor=FFFFFF&labelColor=0A0A0A" alt="Jupyter" />
 
+**AI, Machine Learning, NLP & Computer Vision**
 <br/><br/>
+<table>
+  <tr>
+    <td align="center" width="96">
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="40" height="40" alt="Python" /><br/>
+      <sub>Python</sub>
+    </td>
+    <td align="center" width="96">
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/scikitlearn/scikitlearn-original.svg" width="40" height="40" alt="Scikit-Learn" /><br/>
+      <sub>Scikit-Learn</sub>
+    </td>
+    <td align="center" width="96">
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pytorch/pytorch-original.svg" width="40" height="40" alt="PyTorch" /><br/>
+      <sub>PyTorch</sub>
+    </td>
+    <td align="center" width="96">
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tensorflow/tensorflow-original.svg" width="40" height="40" alt="TensorFlow" /><br/>
+      <sub>TensorFlow</sub>
+    </td>
+    <td align="center" width="96">
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/keras/keras-original.svg" width="40" height="40" alt="Keras" /><br/>
+      <sub>Keras</sub>
+    </td>
+    <td align="center" width="96">
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/opencv/opencv-original.svg" width="40" height="40" alt="OpenCV" /><br/>
+      <sub>OpenCV</sub>
+    </td>
+    <td align="center" width="96">
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/huggingface/huggingface-original.svg" width="40" height="40" alt="Hugging Face / NLP" /><br/>
+      <sub>NLP / HF</sub>
+    </td>
+    <td align="center" width="96">
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/jupyter/jupyter-original.svg" width="40" height="40" alt="Jupyter" /><br/>
+      <sub>Jupyter</sub>
+    </td>
+  </tr>
+</table>
+
+<br/>
 
 **Engineering & Deployment**
-<br/>
-<img src="https://img.shields.io/badge/TypeScript-141414?style=for-the-badge&logo=typescript&logoColor=FFFFFF&labelColor=0A0A0A" alt="TypeScript" />
-<img src="https://img.shields.io/badge/Next.js-141414?style=for-the-badge&logo=nextdotjs&logoColor=FFFFFF&labelColor=0A0A0A" alt="Next.js" />
-<img src="https://img.shields.io/badge/FastAPI-141414?style=for-the-badge&logo=fastapi&logoColor=FFFFFF&labelColor=0A0A0A" alt="FastAPI" />
-<img src="https://img.shields.io/badge/Supabase-141414?style=for-the-badge&logo=supabase&logoColor=FFFFFF&labelColor=0A0A0A" alt="Supabase" />
-<img src="https://img.shields.io/badge/Git-141414?style=for-the-badge&logo=git&logoColor=FFFFFF&labelColor=0A0A0A" alt="Git" />
-<img src="https://img.shields.io/badge/Docker-141414?style=for-the-badge&logo=docker&logoColor=FFFFFF&labelColor=0A0A0A" alt="Docker" />
-<img src="https://img.shields.io/badge/Vercel-141414?style=for-the-badge&logo=vercel&logoColor=FFFFFF&labelColor=0A0A0A" alt="Vercel" />
+<br/><br/>
+<table>
+  <tr>
+    <td align="center" width="110">
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" width="40" height="40" alt="TypeScript" /><br/>
+      <sub>TypeScript</sub>
+    </td>
+    <td align="center" width="110">
+      <img src="./assets/nextjs.svg" width="40" height="40" alt="Next.js" /><br/>
+      <sub>Next.js</sub>
+    </td>
+    <td align="center" width="110">
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/fastapi/fastapi-original.svg" width="40" height="40" alt="FastAPI" /><br/>
+      <sub>FastAPI</sub>
+    </td>
+    <td align="center" width="110">
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/supabase/supabase-original.svg" width="40" height="40" alt="Supabase" /><br/>
+      <sub>Supabase</sub>
+    </td>
+    <td align="center" width="110">
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" width="40" height="40" alt="Git" /><br/>
+      <sub>Git</sub>
+    </td>
+    <td align="center" width="110">
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" width="40" height="40" alt="Docker" /><br/>
+      <sub>Docker</sub>
+    </td>
+    <td align="center" width="110">
+      <img src="./assets/vercel.svg" width="40" height="40" alt="Vercel" /><br/>
+      <sub>Vercel</sub>
+    </td>
+  </tr>
+</table>
 
 </div>
 
@@ -91,16 +157,15 @@ status: "Building, analyzing, and shipping end-to-end AI apps"
 
 ## `03` Featured Projects
 
+<div align="center">
+
 <table>
+  <!-- 4 MIT-Licensed Projects + SwasthyaSetu (Flippable Animated Cards) -->
   <tr>
-    <td width="50%" valign="top">
-      <h3 align="center">SonicWave</h3>
-      <p align="center">
-        Full-stack music streaming platform with personalized recommendations, real-time social listening, audio visualization &amp; listening analytics.
-      </p>
-      <p align="center">
-        <code>Public</code> &nbsp;·&nbsp; <code>TypeScript</code> &nbsp;·&nbsp; <code>MIT</code>
-      </p>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/Codewizard1312/sonicwave">
+        <img src="./assets/project-sonicwave.svg" width="100%" alt="SonicWave — Flippable Card" />
+      </a>
       <p align="center">
         <a href="https://github.com/Codewizard1312/sonicwave">
           <img src="https://img.shields.io/badge/GitHub-141414?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="SonicWave Repo" />
@@ -110,14 +175,10 @@ status: "Building, analyzing, and shipping end-to-end AI apps"
         </a>
       </p>
     </td>
-    <td width="50%" valign="top">
-      <h3 align="center">Sentinel Bharat</h3>
-      <p align="center">
-        India-focused disaster monitoring, satellite observation, CAP warning aggregation &amp; emergency alert platform.
-      </p>
-      <p align="center">
-        <code>Public</code> &nbsp;·&nbsp; <code>TypeScript</code> &nbsp;·&nbsp; <code>MIT</code>
-      </p>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/Codewizard1312/sentinel-bharat">
+        <img src="./assets/project-sentinel-bharat.svg" width="100%" alt="Sentinel Bharat — Flippable Card" />
+      </a>
       <p align="center">
         <a href="https://github.com/Codewizard1312/sentinel-bharat">
           <img src="https://img.shields.io/badge/GitHub-141414?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="Sentinel Bharat Repo" />
@@ -129,14 +190,10 @@ status: "Building, analyzing, and shipping end-to-end AI apps"
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <h3 align="center">CareerPilot AI</h3>
-      <p align="center">
-        Conversational AI career discovery platform built with Next.js, FastAPI, LangGraph &amp; Supabase pgvector.
-      </p>
-      <p align="center">
-        <code>Public</code> &nbsp;·&nbsp; <code>Python</code> &nbsp;·&nbsp; <code>MIT</code>
-      </p>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/Codewizard1312/careerpilot-ai">
+        <img src="./assets/project-careerpilot-ai.svg" width="100%" alt="CareerPilot AI — Flippable Card" />
+      </a>
       <p align="center">
         <a href="https://github.com/Codewizard1312/careerpilot-ai">
           <img src="https://img.shields.io/badge/GitHub-141414?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="CareerPilot AI Repo" />
@@ -146,6 +203,37 @@ status: "Building, analyzing, and shipping end-to-end AI apps"
         </a>
       </p>
     </td>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/Codewizard1312/AttendVision-AI">
+        <img src="./assets/project-attendvision-ai.svg" width="100%" alt="AttendVision AI — Flippable Card" />
+      </a>
+      <p align="center">
+        <a href="https://github.com/Codewizard1312/AttendVision-AI">
+          <img src="https://img.shields.io/badge/GitHub-141414?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="AttendVision AI Repo" />
+        </a>
+        <a href="https://attend-vision-ai-five.vercel.app">
+          <img src="https://img.shields.io/badge/Live%20Demo-FFFFFF?style=for-the-badge&logo=vercel&logoColor=0A0A0A" alt="AttendVision AI Live Demo" />
+        </a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center" valign="top">
+      <a href="https://github.com/Codewizard1312/SwasthyaSetu">
+        <img src="./assets/project-swasthyasetu.svg" width="50%" alt="SwasthyaSetu — Flippable Card" />
+      </a>
+      <p align="center">
+        <a href="https://github.com/Codewizard1312/SwasthyaSetu">
+          <img src="https://img.shields.io/badge/GitHub-141414?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="SwasthyaSetu Repo" />
+        </a>
+        <a href="https://swasthyasetu-web-beta.vercel.app">
+          <img src="https://img.shields.io/badge/Live%20Demo-FFFFFF?style=for-the-badge&logo=vercel&logoColor=0A0A0A" alt="SwasthyaSetu Live Demo" />
+        </a>
+      </p>
+    </td>
+  </tr>
+  <!-- Additional Projects -->
+  <tr>
     <td width="50%" valign="top">
       <h3 align="center">GymFlow AI</h3>
       <p align="center">
@@ -163,8 +251,6 @@ status: "Building, analyzing, and shipping end-to-end AI apps"
         </a>
       </p>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <h3 align="center">RideWise</h3>
       <p align="center">
@@ -182,40 +268,9 @@ status: "Building, analyzing, and shipping end-to-end AI apps"
         </a>
       </p>
     </td>
-    <td width="50%" valign="top">
-      <h3 align="center">SwasthyaSetu</h3>
-      <p align="center">
-        Full-stack AI healthcare screening, biomarker analysis, medication adherence, specialist matching &amp; RAG assistant.
-      </p>
-      <p align="center">
-        <code>Public</code> &nbsp;·&nbsp; <code>TypeScript</code>
-      </p>
-      <p align="center">
-        <a href="https://github.com/Codewizard1312/SwasthyaSetu">
-          <img src="https://img.shields.io/badge/GitHub-141414?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="SwasthyaSetu Repo" />
-        </a>
-        <a href="https://swasthyasetu-web-beta.vercel.app">
-          <img src="https://img.shields.io/badge/Live%20Demo-FFFFFF?style=for-the-badge&logo=vercel&logoColor=0A0A0A" alt="SwasthyaSetu Live Demo" />
-        </a>
-      </p>
-    </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <h3 align="center">AttendVision AI</h3>
-      <p align="center">
-        <code>Public</code> &nbsp;·&nbsp; <code>Python</code> &nbsp;·&nbsp; <code>MIT</code>
-      </p>
-      <p align="center">
-        <a href="https://github.com/Codewizard1312/AttendVision-AI">
-          <img src="https://img.shields.io/badge/GitHub-141414?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="AttendVision AI Repo" />
-        </a>
-        <a href="https://attend-vision-ai-five.vercel.app">
-          <img src="https://img.shields.io/badge/Live%20Demo-FFFFFF?style=for-the-badge&logo=vercel&logoColor=0A0A0A" alt="AttendVision AI Live Demo" />
-        </a>
-      </p>
-    </td>
-    <td width="50%" valign="top">
+    <td colspan="2" align="center" valign="top">
       <h3 align="center">MoneyWise</h3>
       <p align="center">
         Full-stack personal finance &amp; predictive analytics platform.
@@ -232,6 +287,8 @@ status: "Building, analyzing, and shipping end-to-end AI apps"
     </td>
   </tr>
 </table>
+
+</div>
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
