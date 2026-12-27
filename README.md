@@ -12,12 +12,6 @@
     />
   </a>
 
-  <br/>
-
-  <!-- Minimal Monochrome Profile Badge -->
-  <p>
-    <img src="https://img.shields.io/github/followers/Codewizard1312?label=FOLLOWERS&style=for-the-badge&color=171717&labelColor=0A0A0A&logo=github&logoColor=FFFFFF" alt="GitHub Followers" />
-  </p>
 </div>
 
 <img src="./assets/divider.svg" width="100%" alt="" />
@@ -160,7 +154,7 @@
 <div align="center">
 
 <table>
-  <!-- 4 MIT-Licensed Projects + SwasthyaSetu (Flippable Animated Cards) -->
+  <!-- 4 MIT-Licensed Projects + SwasthyaSetu & RideWise (Flippable Animated Cards) -->
   <tr>
     <td width="50%" align="center" valign="top">
       <a href="https://github.com/Codewizard1312/sonicwave">
@@ -218,9 +212,9 @@
     </td>
   </tr>
   <tr>
-    <td colspan="2" align="center" valign="top">
+    <td width="50%" align="center" valign="top">
       <a href="https://github.com/Codewizard1312/SwasthyaSetu">
-        <img src="./assets/project-swasthyasetu.svg" width="50%" alt="SwasthyaSetu — Flippable Card" />
+        <img src="./assets/project-swasthyasetu.svg" width="100%" alt="SwasthyaSetu — Flippable Card" />
       </a>
       <p align="center">
         <a href="https://github.com/Codewizard1312/SwasthyaSetu">
@@ -231,57 +225,16 @@
         </a>
       </p>
     </td>
-  </tr>
-  <!-- Additional Projects -->
-  <tr>
-    <td width="50%" valign="top">
-      <h3 align="center">GymFlow AI</h3>
-      <p align="center">
-        Multi-tenant AI gym management SaaS built with FastAPI, Next.js 15, scikit-learn &amp; Supabase Postgres RLS.
-      </p>
-      <p align="center">
-        <code>Public</code> &nbsp;·&nbsp; <code>Python</code>
-      </p>
-      <p align="center">
-        <a href="https://github.com/Codewizard1312/GymFlowAI">
-          <img src="https://img.shields.io/badge/GitHub-141414?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GymFlow AI Repo" />
-        </a>
-        <a href="https://gymflowai-web.vercel.app">
-          <img src="https://img.shields.io/badge/Live%20Demo-FFFFFF?style=for-the-badge&logo=vercel&logoColor=0A0A0A" alt="GymFlow AI Live Demo" />
-        </a>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3 align="center">RideWise</h3>
-      <p align="center">
-        Multi-platform ride fare comparison platform for India (Delhi NCR).
-      </p>
-      <p align="center">
-        <code>Public</code> &nbsp;·&nbsp; <code>TypeScript</code>
-      </p>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/Codewizard1312/RideWise">
+        <img src="./assets/project-ridewise.svg" width="100%" alt="RideWise — Flippable Card" />
+      </a>
       <p align="center">
         <a href="https://github.com/Codewizard1312/RideWise">
           <img src="https://img.shields.io/badge/GitHub-141414?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="RideWise Repo" />
         </a>
         <a href="https://ridewise-web.vercel.app">
           <img src="https://img.shields.io/badge/Live%20Demo-FFFFFF?style=for-the-badge&logo=vercel&logoColor=0A0A0A" alt="RideWise Live Demo" />
-        </a>
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" align="center" valign="top">
-      <h3 align="center">MoneyWise</h3>
-      <p align="center">
-        Full-stack personal finance &amp; predictive analytics platform.
-      </p>
-      <p align="center">
-        <code>Private</code> &nbsp;·&nbsp; <code>TypeScript</code>
-      </p>
-      <p align="center">
-        <img src="https://img.shields.io/badge/Private%20Repo-262626?style=for-the-badge&logo=github&logoColor=A3A3A3" alt="MoneyWise Private Repository" />
-        <a href="https://moneywise-dun.vercel.app">
-          <img src="https://img.shields.io/badge/Live%20Demo-FFFFFF?style=for-the-badge&logo=vercel&logoColor=0A0A0A" alt="MoneyWise Live Demo" />
         </a>
       </p>
     </td>
