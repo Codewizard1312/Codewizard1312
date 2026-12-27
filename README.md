@@ -268,31 +268,20 @@
 ## `04` GitHub Analytics
 
 <div align="center">
-  <img
-    height="168"
-    src="https://github-readme-stats.vercel.app/api?username=Codewizard1312&show_icons=true&bg_color=0A0A0A&title_color=FFFFFF&icon_color=D4D4D4&text_color=A3A3A3&border_color=262626&count_private=true"
-    alt="GitHub Stats"
-  />
-  <img
-    height="168"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Codewizard1312&layout=compact&bg_color=0A0A0A&title_color=FFFFFF&text_color=A3A3A3&border_color=262626&langs_count=8"
-    alt="Top Languages"
-  />
+  <table>
+    <tr>
+      <td width="50%" align="center">
+        <img src="./assets/stats-card.svg" width="100%" alt="GitHub Stats" />
+      </td>
+      <td width="50%" align="center">
+        <img src="./assets/top-langs.svg" width="100%" alt="Top Languages" />
+      </td>
+    </tr>
+  </table>
 
-  <br/><br/>
+  <br/>
 
-  <img
-    src="https://streak-stats.demolab.com?user=Codewizard1312&background=0A0A0A&border=262626&stroke=262626&ring=FFFFFF&fire=E5E5E5&currStreakNum=FFFFFF&sideNums=E5E5E5&currStreakLabel=A3A3A3&sideLabels=737373&dates=737373"
-    alt="GitHub Streak"
-  />
-
-  <br/><br/>
-
-  <img
-    width="100%"
-    src="https://github-readme-activity-graph.vercel.app/graph?username=Codewizard1312&bg_color=0A0A0A&color=D4D4D4&line=FFFFFF&point=FFFFFF&area=true&area_color=404040&hide_border=false"
-    alt="Contribution Activity Graph"
-  />
+  <img src="./assets/activity-graph.svg" width="100%" alt="Contribution Activity Graph" />
 </div>
 
 <img src="./assets/divider.svg" width="100%" alt="" />
