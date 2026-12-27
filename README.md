@@ -154,7 +154,7 @@
 <div align="center">
 
 <table>
-  <!-- 4 MIT-Licensed Projects + SwasthyaSetu & RideWise (Flippable Animated Cards) -->
+  <!-- 4 Core Projects + 2 Tableau + 2 Power BI (Flippable Thumbnail Cards) -->
   <tr>
     <td width="50%" align="center" valign="top">
       <a href="https://github.com/Codewizard1312/sonicwave">
@@ -185,19 +185,6 @@
   </tr>
   <tr>
     <td width="50%" align="center" valign="top">
-      <a href="https://github.com/Codewizard1312/careerpilot-ai">
-        <img src="./assets/project-careerpilot-ai.svg" width="100%" alt="CareerPilot AI — Flippable Card" />
-      </a>
-      <p align="center">
-        <a href="https://github.com/Codewizard1312/careerpilot-ai">
-          <img src="https://img.shields.io/badge/GitHub-141414?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="CareerPilot AI Repo" />
-        </a>
-        <a href="https://careerpilot-ai-web-sepia.vercel.app">
-          <img src="https://img.shields.io/badge/Live%20Demo-FFFFFF?style=for-the-badge&logo=vercel&logoColor=0A0A0A" alt="CareerPilot AI Live Demo" />
-        </a>
-      </p>
-    </td>
-    <td width="50%" align="center" valign="top">
       <a href="https://github.com/Codewizard1312/AttendVision-AI">
         <img src="./assets/project-attendvision-ai.svg" width="100%" alt="AttendVision AI — Flippable Card" />
       </a>
@@ -210,8 +197,6 @@
         </a>
       </p>
     </td>
-  </tr>
-  <tr>
     <td width="50%" align="center" valign="top">
       <a href="https://github.com/Codewizard1312/SwasthyaSetu">
         <img src="./assets/project-swasthyasetu.svg" width="100%" alt="SwasthyaSetu — Flippable Card" />
@@ -225,17 +210,52 @@
         </a>
       </p>
     </td>
+  </tr>
+  <tr>
     <td width="50%" align="center" valign="top">
-      <a href="https://github.com/Codewizard1312/RideWise">
-        <img src="./assets/project-ridewise.svg" width="100%" alt="RideWise — Flippable Card" />
+      <a href="https://github.com/Codewizard1312/episcope-360-covid19-intelligence">
+        <img src="./assets/project-episcope-360.svg" width="100%" alt="EPISCOPE 360 — Tableau Flippable Card" />
       </a>
       <p align="center">
-        <a href="https://github.com/Codewizard1312/RideWise">
-          <img src="https://img.shields.io/badge/GitHub-141414?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="RideWise Repo" />
+        <a href="https://github.com/Codewizard1312/episcope-360-covid19-intelligence">
+          <img src="https://img.shields.io/badge/GitHub-141414?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="EPISCOPE 360 Repo" />
         </a>
-        <a href="https://ridewise-web.vercel.app">
-          <img src="https://img.shields.io/badge/Live%20Demo-FFFFFF?style=for-the-badge&logo=vercel&logoColor=0A0A0A" alt="RideWise Live Demo" />
+        <img src="https://img.shields.io/badge/Tableau-FFFFFF?style=for-the-badge" alt="Tableau" />
+      </p>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/Codewizard1312/aegis-360-defence-intelligence">
+        <img src="./assets/project-aegis-360.svg" width="100%" alt="AEGIS 360 — Tableau Flippable Card" />
+      </a>
+      <p align="center">
+        <a href="https://github.com/Codewizard1312/aegis-360-defence-intelligence">
+          <img src="https://img.shields.io/badge/GitHub-141414?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="AEGIS 360 Repo" />
         </a>
+        <img src="https://img.shields.io/badge/Tableau-FFFFFF?style=for-the-badge" alt="Tableau" />
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/Codewizard1312/RiskLens">
+        <img src="./assets/project-risklens.svg" width="100%" alt="RiskLens — Power BI Flippable Card" />
+      </a>
+      <p align="center">
+        <a href="https://github.com/Codewizard1312/RiskLens">
+          <img src="https://img.shields.io/badge/GitHub-141414?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="RiskLens Repo" />
+        </a>
+        <img src="https://img.shields.io/badge/Power%20BI-FFFFFF?style=for-the-badge" alt="Power BI" />
+      </p>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/Codewizard1312/InstaPulse-360">
+        <img src="./assets/project-instapulse-360.svg" width="100%" alt="InstaPulse 360 — Power BI Flippable Card" />
+      </a>
+      <p align="center">
+        <a href="https://github.com/Codewizard1312/InstaPulse-360">
+          <img src="https://img.shields.io/badge/GitHub-141414?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="InstaPulse 360 Repo" />
+        </a>
+        <img src="https://img.shields.io/badge/Power%20BI-FFFFFF?style=for-the-badge" alt="Power BI" />
       </p>
     </td>
   </tr>
@@ -280,11 +300,7 @@
 ## `05` Contribution Snake
 
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Codewizard1312/Codewizard1312/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Codewizard1312/Codewizard1312/output/github-snake.svg" />
-    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/Codewizard1312/Codewizard1312/output/github-snake-dark.svg" width="100%" />
-  </picture>
+  <img src="./assets/snake-card.svg" width="100%" alt="Rotating Contribution Snake and Graph" />
 </div>
 
 <img src="./assets/divider.svg" width="100%" alt="" />
