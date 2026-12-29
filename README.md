@@ -300,10 +300,10 @@
   <a href="https://github.com/Codewizard1312">
     <img src="https://img.shields.io/badge/GitHub-Codewizard1312-141414?style=for-the-badge&logo=github&logoColor=FFFFFF&labelColor=0A0A0A" alt="GitHub" />
   </a>
-  <!-- Optional: uncomment and fill in when ready
-  <a href="https://linkedin.com/in/YOUR_LINKEDIN">
-    <img src="https://img.shields.io/badge/LinkedIn-141414?style=for-the-badge&logo=linkedin&logoColor=FFFFFF&labelColor=0A0A0A" alt="LinkedIn" />
+  <a href="https://www.linkedin.com/in/ayush-bhushan-408174320/">
+    <img src="./assets/linkedin-badge.svg" height="28" alt="LinkedIn — Ayush Bhushan" />
   </a>
+  <!-- Optional: uncomment and fill in when ready
   <a href="mailto:YOUR_EMAIL">
     <img src="https://img.shields.io/badge/Email-141414?style=for-the-badge&logo=gmail&logoColor=FFFFFF&labelColor=0A0A0A" alt="Email" />
   </a>
